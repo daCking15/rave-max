@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rave Max — Ticket Tracking, Amplified</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <div class="grain"></div>
+
+  <nav class="nav">
+    <div class="nav-logo">
+      <span class="logo-icon">&#9889;</span>
+      <span class="logo-text">RAVE <span class="logo-accent">MAX</span></span>
+    </div>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#how">How It Works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#" class="btn btn-nav">Get Early Access</a>
+    </div>
+    <button class="mobile-menu" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="hero-glow hero-glow-3"></div>
+    <div class="hero-content">
+      <p class="hero-tag">NEXT-GEN TICKET TRACKING</p>
+      <h1 class="hero-title">
+        Track Issues<br>
+        at <span class="text-gradient">Light Speed</span>
+      </h1>
+      <p class="hero-sub">
+        Rave Max is the ticket tracker that keeps up with your team's velocity.
+        Beautiful, blazing fast, and built for the future.
+      </p>
+      <div class="hero-actions">
+        <a href="#" class="btn btn-primary">
+          <span class="btn-pulse"></span>
+          Join the Waitlist
+        </a>
+        <a href="#features" class="btn btn-ghost">Explore Features &darr;</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">10x</span>
+          <span class="stat-label">Faster Triage</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">0ms</span>
+          <span class="stat-label">Perceived Lag</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">&infin;</span>
+          <span class="stat-label">Vibes</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="ticket-card ticket-1">
+        <div class="ticket-header">
+          <span class="ticket-tag tag-bug">BUG</span>
+          <span class="ticket-id">#4201</span>
+        </div>
+        <p class="ticket-title">Fix neon overflow on dashboard</p>
+        <div class="ticket-footer">
+          <span class="ticket-avatar">CK</span>
+          <span class="ticket-priority priority-high">HIGH</span>
+        </div>
+      </div>
+      <div class="ticket-card ticket-2">
+        <div class="ticket-header">
+          <span class="ticket-tag tag-feature">FEATURE</span>
+          <span class="ticket-id">#4202</span>
+        </div>
+        <p class="ticket-title">Add real-time collab cursors</p>
+        <div class="ticket-footer">
+          <span class="ticket-avatar">JD</span>
+          <span class="ticket-priority priority-med">MED</span>
+        </div>
+      </div>
+      <div class="ticket-card ticket-3">
+        <div class="ticket-header">
+          <span class="ticket-tag tag-task">TASK</span>
+          <span class="ticket-id">#4203</span>
+        </div>
+        <p class="ticket-title">Deploy v2.0 to production</p>
+        <div class="ticket-footer">
+          <span class="ticket-avatar">AX</span>
+          <span class="ticket-priority priority-low">LOW</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="features" id="features">
+    <h2 class="section-title">Why <span class="text-gradient">Rave Max</span>?</h2>
+    <p class="section-sub">Every feature designed to keep your flow state unbroken.</p>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">&#9889;</div>
+        <h3>Instant Everything</h3>
+        <p>Sub-millisecond UI updates. Your tickets move as fast as your thoughts.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">&#127912;</div>
+        <h3>Customizable Boards</h3>
+        <p>Kanban, list, timeline — switch views without losing context.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">&#128274;</div>
+        <h3>Role-Based Access</h3>
+        <p>Granular permissions so the right people see the right tickets.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">&#129302;</div>
+        <h3>AI Auto-Triage</h3>
+        <p>Machine learning classifies, prioritizes, and routes incoming issues automatically.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">&#128640;</div>
+        <h3>CI/CD Integrations</h3>
+        <p>Link tickets to deploys. Auto-close on merge. Stay in sync with your pipeline.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">&#127760;</div>
+        <h3>Real-Time Collab</h3>
+        <p>See who's viewing, editing, and commenting — live presence across every board.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <h2 class="section-title">How It <span class="text-gradient">Works</span></h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>Create a Project</h3>
+        <p>Spin up a workspace in seconds. Invite your team via link or email.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>Drop in Tickets</h3>
+        <p>File bugs, features, and tasks. AI suggests labels and assignees automatically.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>Ship Faster</h3>
+        <p>Track progress in real-time. Celebrate every deploy with the team.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing" id="pricing">
+    <h2 class="section-title"><span class="text-gradient">Pricing</span></h2>
+    <p class="section-sub">Simple plans that scale with your squad.</p>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <h3>Starter</h3>
+        <div class="price">$0<span>/mo</span></div>
+        <ul>
+          <li>Up to 5 members</li>
+          <li>Unlimited tickets</li>
+          <li>Basic integrations</li>
+        </ul>
+        <a href="#" class="btn btn-ghost">Get Started</a>
+      </div>
+      <div class="price-card price-card-featured">
+        <div class="price-badge">MOST POPULAR</div>
+        <h3>Pro</h3>
+        <div class="price">$12<span>/mo</span></div>
+        <ul>
+          <li>Unlimited members</li>
+          <li>AI auto-triage</li>
+          <li>Advanced analytics</li>
+          <li>Priority support</li>
+        </ul>
+        <a href="#" class="btn btn-primary"><span class="btn-pulse"></span>Join Waitlist</a>
+      </div>
+      <div class="price-card">
+        <h3>Enterprise</h3>
+        <div class="price">Custom</div>
+        <ul>
+          <li>SSO &amp; SAML</li>
+          <li>Dedicated instance</li>
+          <li>SLA guarantee</li>
+          <li>Onboarding concierge</li>
+        </ul>
+        <a href="#" class="btn btn-ghost">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="cta-glow"></div>
+    <h2>Ready to <span class="text-gradient">Rave</span>?</h2>
+    <p>Get early access and be the first to experience ticket tracking at full volume.</p>
+    <div class="cta-form">
+      <input type="email" placeholder="you@company.com" aria-label="Email address">
+      <button class="btn btn-primary"><span class="btn-pulse"></span>Notify Me</button>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo-icon">&#9889;</span>
+        <span class="logo-text">RAVE <span class="logo-accent">MAX</span></span>
+        <p>Ticket tracking, amplified.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Product</h4>
+          <a href="#">Features</a>
+          <a href="#">Pricing</a>
+          <a href="#">Changelog</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">Blog</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Rave Max. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
